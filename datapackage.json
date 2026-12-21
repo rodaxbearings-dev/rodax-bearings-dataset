@@ -1,0 +1,70 @@
+{
+  "name": "rodax-bearings-catalogue-dimensions",
+  "title": "RODAX Bearings Catalogue Dimensions",
+  "version": "1.0.0",
+  "licenses": [
+    { "name": "CC-BY-4.0", "title": "Creative Commons Attribution 4.0 International", "path": "https://creativecommons.org/licenses/by/4.0/" }
+  ],
+  "contributors": [
+    { "title": "Jinan Ruidake Bearing Co., Ltd. (RODAX Bearings)", "role": "author", "homepage": "https://rodaxbearings.com/" }
+  ],
+  "sources": [
+    { "title": "RODAX Bearings product catalogue", "path": "https://rodaxbearings.com/products/" }
+  ],
+  "resources": [
+    {
+      "name": "bearings",
+      "path": "data/bearings.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          { "name": "model", "type": "string" },
+          { "name": "category", "type": "string" },
+          { "name": "category_name", "type": "string" },
+          { "name": "series", "type": "string" },
+          { "name": "design", "type": "string" },
+          { "name": "d_mm", "type": "number", "unit": "mm" },
+          { "name": "D_mm", "type": "number", "unit": "mm" },
+          { "name": "B_mm", "type": "number", "unit": "mm" },
+          { "name": "width_symbol", "type": "string" },
+          { "name": "inch", "type": "string" },
+          { "name": "variant_count", "type": "integer" },
+          { "name": "url", "type": "string", "format": "uri" }
+        ],
+        "primaryKey": ["model"]
+      }
+    },
+    {
+      "name": "variants",
+      "path": "data/variants.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          { "name": "variant", "type": "string" },
+          { "name": "suffix", "type": "string" },
+          { "name": "suffix_group", "type": "string" },
+          { "name": "build", "type": "string" },
+          { "name": "source_url", "type": "string", "format": "uri" }
+        ]
+      }
+    },
+    {
+      "name": "categories",
+      "path": "data/categories.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "units_and_special",
+      "path": "data/units_and_special.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ]
+}

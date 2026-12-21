@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this dataset in a paper, a tool or a published comparison, please cite it as below."
+title: "RODAX Bearings Catalogue Dimensions"
+abstract: >-
+  Boundary dimensions (bore, outside diameter, width) and orderable suffix
+  variants for 1,606 rolling bearing catalogue numbers across eight families,
+  plus 152 housed units and adapter sleeves. Geometry only; no pricing data.
+authors:
+  - name: "Jinan Ruidake Bearing Co., Ltd."
+    alias: "RODAX Bearings"
+    city: "Jinan"
+    region: "Shandong"
+    country: "CN"
+    website: "https://rodaxbearings.com/"
+    email: "sales@rodaxbearings.com"
+type: dataset
+license: CC-BY-4.0
+repository-code: "https://github.com/rodaxbearings-dev/rodax-bearings-dataset"
+url: "https://rodaxbearings.com/"
+keywords:
+  - bearings
+  - rolling bearings
+  - ISO 15
+  - ISO 355
+  - boundary dimensions
+  - mechanical engineering
+  - MRO
+date-released: "2026-12-21"
+version: "1.0.0"
